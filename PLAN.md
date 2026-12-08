@@ -7,7 +7,7 @@
 ---
 
 ## Milestone 1: C++ Foundation, Combat Core, Character & Soft-Lock Camera
-**Status:** `[ ] In Progress`
+**Status:** `[x] Complete`
 - Clean up placeholder Blueprint-to-C++ bootstrap class (`InkBootstrap`) and configure `InkBladeUE5.Build.cs` (`EnhancedInput`, `Niagara`, `PublicIncludePaths`).
 - Add `.gitattributes` for Git LFS tracking of UE binary assets and create `PLAN.md`.
 - Implement Murim progression enums, `FInkCharacterAttributes`, `UInkWeaponDataAsset`, and `UInkMartialArtDataAsset` (`Source/InkBladeUE5/Data/InkItemTypes.*`).
